@@ -3,6 +3,8 @@
     * Node.js part summit-app-nodejs
     * PWA application - summit-app
 * Integrate timer package (job scheduler) \[MS]
+* Small Improvements
+  * Delete subscriptions that are no longer valid (is 410 the correct response to detect "not subscribed?"
 * Create Deck \[MS+MK]
   * Constraints: 20 minutes
     * Part I: Deck (15m)
