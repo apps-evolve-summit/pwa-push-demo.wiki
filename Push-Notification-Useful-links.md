@@ -19,3 +19,5 @@
 10. Service Worker Registration - [https://developer.mozilla.org/en-US/docs/Web/API/ServiceWorkerRegistration](https://developer.mozilla.org/en-US/docs/Web/API/ServiceWorkerRegistration)
 
 11. Push Manager - [https://developer.mozilla.org/en-US/docs/Web/API/PushManager](https://developer.mozilla.org/en-US/docs/Web/API/PushManager)
+
+12. Encrytption Data Payloads - https://developers.google.com/web/updates/2016/03/web-push-encryption
